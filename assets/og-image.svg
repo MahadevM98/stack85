@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C5CFC"/>
+      <stop offset="0.5" stop-color="#B14DFF"/>
+      <stop offset="1" stop-color="#FF5DA2"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.2" r="0.8">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g transform="translate(110,210)">
+    <rect x="0" y="0" width="90" height="90" rx="24" fill="#ffffff" opacity="0.95"/>
+    <path d="M30 30h30M30 45h30M30 60h18" stroke="#7C5CFC" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text x="110" y="400" font-family="Sora, Arial, sans-serif" font-size="86" font-weight="800" fill="#ffffff">Stack85</text>
+  <text x="112" y="470" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="500" fill="#ffffff" opacity="0.92">Modern software, simply built to last.</text>
+</svg>

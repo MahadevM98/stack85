@@ -1,51 +1,87 @@
-# Stack85 Website
+# Stack85 | Company Website
 
-A clean, modern, minimalist marketing site for **Stack85**, a software company.
-Black-and-white design, strong typography, smooth micro-interactions, fully responsive.
+A modern, colorful, premium company website for **Stack85**, built with plain HTML, CSS, and JavaScript. No frameworks, no build tools, no backend. Just fast, accessible, beautifully designed static files.
 
-Built as a static site with **only HTML, CSS, and JavaScript**: no build process,
-no dependencies, no frameworks.
+## ✨ Features
 
-## Structure
+- **Hero** with animated gradient orbs, floating shapes, and counters
+- **About** with concise, authentic copy
+- **Products** showcase featuring **Velora** (designed to scale with future products)
+- **Why Stack85** | five guiding principles on a premium dark section
+- **Contact** with a clean email CTA
+- Responsive, mobile-first layout that adapts from phones to large desktops
+- Smooth scroll-reveal animations, hover lift, glassmorphism, gradient text
+- Accessibility: skip link, focus states, reduced-motion support, semantic markup
+- SEO: meta tags, Open Graph, Twitter cards, JSON-LD structured data, sitemap, robots.txt
+- Custom 404 page
+
+## 📁 Structure
 
 ```
-index.html   # all page content & sections
-styles.css   # all styling (design tokens, layout, components, animations)
-script.js    # menu toggle, scroll header, reveal-on-scroll
-.nojekyll    # tells GitHub Pages to serve files as-is
+Stack85/
+├── index.html
+├── 404.html
+├── css/
+│   └── styles.css
+├── js/
+│   └── main.js
+├── assets/
+│   ├── favicon.svg
+│   └── og-image.svg
+├── images/            (add raster imagery here)
+├── robots.txt
+├── sitemap.xml
+└── README.md
 ```
 
-## Sections
+## 🚀 Deploy to GitHub Pages
 
-- Hero
-- About Stack85
-- Products, featuring **Velora** (https://velora.stack85.com)
-- Philosophy
-- Contact
-- Footer
+1. Create a new repository (e.g. `stack85`) and push these files to the default branch (`main` or `master`).
+2. Go to **Settings → Pages**.
+3. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+4. Select the branch (e.g. `main`) and the `/ (root)` folder.
+5. Save. Your site will be live at `https://<your-username>.github.io/stack85/` within a minute.
 
-## Run locally
+> **Project-page note:** When hosted at a sub-path (`/stack85/`), all links in this
+> project use **relative paths** (`css/styles.css`, `assets/favicon.svg`, `#about`,
+> etc.) so navigation and assets work correctly out of the box. Before launch, update
+> the canonical URL, Open Graph URL, and sitemap/robots entries in `index.html`,
+> `sitemap.xml`, and `robots.txt` to your final domain.
 
-Just open `index.html` in a browser, or serve it:
+## 🌐 Custom Domain (optional)
+
+1. In **Settings → Pages → Custom domain**, enter your domain (e.g. `stack85.com`).
+2. Add a `CNAME` record pointing to `<your-username>.github.io` (or an `A` record set for apex domains).
+3. Enable **Enforce HTTPS**.
+
+Update the canonical/sitemap URLs in `index.html`, `sitemap.xml`, and `robots.txt` to match.
+
+## 🛠 Local Preview
+
+No build step required. For best results (correct relative paths), serve the folder over HTTP:
 
 ```bash
-npx serve .
-# or
+# Python
 python -m http.server 8000
+# or Node
+npx serve
 ```
 
-## Deploy to GitHub Pages
+Then open `http://localhost:8000`.
 
-1. Push this folder to a GitHub repository.
-2. In the repo: **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
-3. Choose the branch (e.g. `main`) and `/ (root)` folder.
-4. Save. The site will be live at `https://<user>.github.io/<repo>/`.
+## 🧩 Editing
 
-No build step is required. GitHub Pages serves the static files directly.
+- **Add a product:** duplicate a `.product-card` block in `index.html` under `.product-grid`.
+- **Change colors:** edit the CSS custom properties at the top of `css/styles.css` (`:root`).
+- **Update copy:** edit the HTML directly. Content lives inline, no templating layer.
 
-## Notes
+## ♿ Accessibility & Performance
 
-- All fonts use a system stack (no external web-font requests) for fast first paint.
-- Favicon is an inline SVG data URI (zero extra requests).
-- Animations respect `prefers-reduced-motion`.
-- Skip-to-content link and semantic landmarks for accessibility.
+- Semantic HTML, ARIA labels, skip link, visible focus rings
+- `prefers-reduced-motion` disables animations
+- Lightweight vanilla JS (~2 KB), IntersectionObserver-based reveal
+- System + Google Fonts with `preconnect`
+
+---
+
+© Stack85. Designed & built with care.

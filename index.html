@@ -2,282 +2,378 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#ffffff" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
-  <!-- Primary SEO -->
-  <title>Stack85: Software, refined.</title>
-  <meta name="description" content="Stack85 is a software company building fast, focused, and beautifully crafted products. We design tools that respect attention and earn trust." />
+  <title>Stack85 | Modern software, simply built to last.</title>
+  <meta name="description" content="Stack85 builds modern software that is simple, reliable, and thoughtfully designed. Meet Velora, our customer engagement and lead management platform." />
+  <meta name="keywords" content="Stack85, software company, Velora, customer engagement, lead management, software products, modern software" />
   <meta name="author" content="Stack85" />
+  <meta name="theme-color" content="#0BB5C9" />
+  <meta name="color-scheme" content="light" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Stack85" />
+  <meta name="mobile-web-app-capable" content="yes" />
   <link rel="canonical" href="https://stack85.com/" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Stack85: Software, refined." />
-  <meta property="og:description" content="A software company building fast, focused, and beautifully crafted products." />
+  <meta property="og:title" content="Stack85 | Modern software, simply built to last." />
+  <meta property="og:description" content="Stack85 builds modern software that is simple, reliable, and thoughtfully designed." />
   <meta property="og:url" content="https://stack85.com/" />
   <meta property="og:site_name" content="Stack85" />
+  <meta property="og:image" content="assets/og-image.svg" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Stack85: Software, refined." />
-  <meta name="twitter:description" content="A software company building fast, focused, and beautifully crafted products." />
+  <meta name="twitter:title" content="Stack85 | Modern software, simply built to last." />
+  <meta name="twitter:description" content="Stack85 builds modern software that is simple, reliable, and thoughtfully designed." />
+  <meta name="twitter:image" content="assets/og-image.svg" />
 
-  <!-- Favicon (inline SVG, no extra request) -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230a0a0a'/%3E%3Ctext x='50' y='70' font-family='Georgia,serif' font-size='54' fill='%23ffffff' text-anchor='middle' font-weight='700'%3ES%3C/text%3E%3C/svg%3E" />
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+  <link rel="mask-icon" href="assets/favicon.svg" color="#6C4DFF" />
 
-  <link rel="preconnect" href="https://velora.stack85.com" />
-  <link rel="stylesheet" href="styles.css" />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Stack85",
+    "url": "https://stack85.com",
+    "description": "Stack85 builds modern software that is simple, reliable, and thoughtfully designed.",
+    "email": "velora@stack85.com",
+    "brand": {
+      "@type": "Brand",
+      "name": "Velora"
+    }
+  }
+  </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <!-- Skip link for accessibility -->
+  <a href="#main" class="skip-link">Skip to content</a>
 
-  <!-- Scroll progress -->
-  <div class="scroll-progress" aria-hidden="true"><span></span></div>
-
-  <!-- Film grain overlay -->
-  <div class="grain" aria-hidden="true"></div>
+  <!-- Animated background -->
+  <div class="aurora" aria-hidden="true">
+    <span class="aurora__blob aurora__blob--1"></span>
+    <span class="aurora__blob aurora__blob--2"></span>
+    <span class="aurora__blob aurora__blob--3"></span>
+  </div>
 
   <!-- Header / Nav -->
   <header class="site-header" id="top">
-    <div class="container nav">
+    <nav class="nav" aria-label="Primary">
       <a href="#top" class="brand" aria-label="Stack85 home">
-        <span class="brand-mark">Stack85</span>
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34" role="img" aria-hidden="true">
+            <defs>
+              <linearGradient id="brandGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#7C5CFC" />
+                <stop offset="0.5" stop-color="#B14DFF" />
+                <stop offset="1" stop-color="#FF5DA2" />
+              </linearGradient>
+            </defs>
+            <rect x="3" y="3" width="34" height="34" rx="10" fill="url(#brandGrad)" />
+            <path d="M14 13h12M14 20h12M14 27h7" stroke="#fff" stroke-width="2.6" stroke-linecap="round" />
+          </svg>
+        </span>
+        <span class="brand__name">Stack85</span>
       </a>
 
-      <span class="status" aria-hidden="true">
-        <span class="status-dot"></span>
-        <span class="status-label">Available for work</span>
-      </span>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#why">Why Stack85</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
 
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#products">Products</a>
-        <a href="#philosophy">Philosophy</a>
-        <a href="#contact" class="nav-cta">Contact</a>
-      </nav>
-      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-nav">
-        <span></span><span></span>
+      <a href="#products" class="btn btn--primary nav__cta">Explore Products</a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
       </button>
-    </div>
-    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
-      <a href="#about">About</a>
-      <a href="#products">Products</a>
-      <a href="#philosophy">Philosophy</a>
-      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main id="main">
-
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
-      <div class="container">
-        <p class="eyebrow reveal">
-          <span class="eyebrow-dot" aria-hidden="true"></span>
-          <span>Stack85 &nbsp;/&nbsp; Independent software studio</span>
-        </p>
+      <div class="hero__inner container">
+        <div class="hero__content reveal">
+          <span class="eyebrow">
+            <span class="eyebrow__dot"></span> Software, crafted with intent
+          </span>
+          <h1 id="hero-title" class="hero__title">
+            We build modern software that is
+            <span class="grad-text">simple, reliable,</span>
+            and thoughtfully designed.
+          </h1>
+          <p class="hero__lead">
+            Stack85 is a software company obsessed with quality. We craft products
+            that feel effortless to use, perform beautifully under pressure, and
+            earn trust by doing the small things right.
+          </p>
+          <div class="hero__actions">
+            <a href="#products" class="btn btn--primary btn--lg">
+              Explore Products
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="#about" class="btn btn--ghost btn--lg">Our story</a>
+          </div>
 
-        <h1 id="hero-title" class="hero-title reveal-lines">
-          <span class="line"><span class="line-inner">Software,</span></span>
-          <span class="line"><span class="line-inner muted">refined.</span></span>
-        </h1>
-
-        <p class="lead reveal">We build focused, fast, and quietly powerful products. Tools that respect attention, earn trust, and disappear into your work.</p>
-
-        <div class="hero-actions reveal">
-          <a href="#products" class="btn btn-primary magnetic">Explore products</a>
-          <a href="#about" class="btn btn-ghost">About the studio</a>
+          <ul class="hero__stats" aria-label="Stack85 at a glance">
+            <li><strong data-count="100" data-suffix="%">0%</strong><span>Obsession with craft</span></li>
+            <li><strong data-count="85" data-suffix="">0</strong><span>Projects shipped right</span></li>
+            <li><strong data-count="1" data-suffix="">0</strong><span>Product in market</span></li>
+          </ul>
         </div>
 
-        <div class="hero-meta reveal" aria-hidden="true">
-          <div class="meta-item"><span class="meta-k">Est.</span><span class="meta-v">2025</span></div>
-          <div class="meta-item"><span class="meta-k">Model</span><span class="meta-v">Independent</span></div>
-          <div class="meta-item"><span class="meta-k">Team</span><span class="meta-v">Small, senior</span></div>
-          <div class="meta-item"><span class="meta-k">Working</span><span class="meta-v">Remote, worldwide</span></div>
+        <!-- Animated visual -->
+        <div class="hero__visual reveal" aria-hidden="true">
+          <div class="orb orb--large">
+            <div class="orb__ring"></div>
+            <div class="orb__ring orb__ring--2"></div>
+            <div class="orb__core"></div>
+          </div>
+          <span class="chip chip--1 glass">⚡ Fast</span>
+          <span class="chip chip--2 glass">♥ Reliable</span>
+          <span class="chip chip--3 glass">✺ Beautiful</span>
+          <span class="float-shape float-shape--a"></span>
+          <span class="float-shape float-shape--b"></span>
+          <span class="float-shape float-shape--c"></span>
         </div>
       </div>
-      <div class="hero-rule reveal" aria-hidden="true"></div>
+
+      <div class="hero__wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,120 480,16 720,48 C960,80 1200,128 1440,72 L1440,120 L0,120 Z" fill="var(--bg)"/></svg>
+      </div>
     </section>
 
-    <!-- Marquee -->
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span class="marquee-group">
-          <span>Focused</span><span class="dot">·</span>
-          <span>Fast</span><span class="dot">·</span>
-          <span>Crafted</span><span class="dot">·</span>
-          <span>Trustworthy</span><span class="dot">·</span>
-          <span>Restraint</span><span class="dot">·</span>
-          <span>Clarity</span><span class="dot">·</span>
-        </span>
-        <span class="marquee-group">
-          <span>Focused</span><span class="dot">·</span>
-          <span>Fast</span><span class="dot">·</span>
-          <span>Crafted</span><span class="dot">·</span>
-          <span>Trustworthy</span><span class="dot">·</span>
-          <span>Restraint</span><span class="dot">·</span>
-          <span>Clarity</span><span class="dot">·</span>
-        </span>
-      </div>
-    </div>
-
     <!-- About -->
-    <section id="about" class="section about" aria-labelledby="about-title">
-      <div class="container two-col">
-        <div class="col-intro reveal">
-          <p class="section-index">01. About</p>
-          <h2 id="about-title">A software studio built on restraint.</h2>
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <div class="section-head reveal">
+          <span class="kicker">About</span>
+          <h2 id="about-title" class="section-title">Software worth trusting.</h2>
         </div>
-        <div class="col-body reveal">
-          <p class="big">Stack85 is a small, deliberate software studio. We make products that do a few things exceptionally well, and nothing they don't need to.</p>
-          <p>We believe the best software feels inevitable: clear in purpose, precise in detail, and effortless to use. We sweat the parts most teams skip: the empty states, the transitions, the milliseconds between intention and result. Because craft is what separates a product people use from one people love.</p>
-          <p>We work in the open, ship incrementally, and measure success in trust earned over time, not in noise made once.</p>
+        <div class="about__grid">
+          <p class="about__lead reveal">
+            Stack85 exists to prove that software can be both powerful and
+            uncomplicated. We build products that respect people's time,
+            attention, and trust, engineered to perform, designed to delight,
+            and maintained to last.
+          </p>
+          <div class="about__cards">
+            <article class="about-card glass reveal">
+              <div class="about-card__icon">◆</div>
+              <h3>What we believe</h3>
+              <p>Great software disappears. When the experience is right, the tool fades and the work takes center stage.</p>
+            </article>
+            <article class="about-card glass reveal">
+              <div class="about-card__icon">✦</div>
+              <h3>Why we exist</h3>
+              <p>To raise the standard by building products that are thoughtful by default, reliable by design, and fast for everyone.</p>
+            </article>
+            <article class="about-card glass reveal">
+              <div class="about-card__icon">❖</div>
+              <h3>How we work</h3>
+              <p>Small team, sharp focus, relentless iteration. We sweat the details others skip so you don't have to.</p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- Products -->
-    <section id="products" class="section products" aria-labelledby="products-title">
+    <section class="products section" id="products" aria-labelledby="products-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-index">02. Products</p>
-          <h2 id="products-title">Built to be used, not just shipped.</h2>
-          <p class="section-sub">A focused portfolio. Each product solves one problem well.</p>
+          <span class="kicker">Products</span>
+          <h2 id="products-title" class="section-title">Built by us, used with confidence.</h2>
+          <p class="section-sub">A growing family of products, each crafted with the same care for speed, design, and trust.</p>
         </div>
 
-        <article class="product-card reveal">
-          <div class="product-card-main">
-            <div class="product-meta">
-              <span class="product-tag">Customer engagement</span>
-              <span class="product-status"><span class="status-dot"></span> Live</span>
+        <div class="product-grid">
+          <!-- Product: Velora -->
+          <article class="product-card glass reveal" id="velora">
+            <div class="product-card__top">
+              <div class="product-logo" aria-hidden="true">
+                <svg viewBox="0 0 48 48" width="48" height="48">
+                  <defs>
+                    <linearGradient id="veloraGrad" x1="0" y1="0" x2="1" y2="1">
+                      <stop offset="0" stop-color="#22D3EE" />
+                      <stop offset="1" stop-color="#7C5CFC" />
+                    </linearGradient>
+                  </defs>
+                  <rect x="4" y="4" width="40" height="40" rx="12" fill="url(#veloraGrad)" />
+                  <path d="M16 30l8-14 8 14" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                  <circle cx="24" cy="30" r="2.6" fill="#fff"/>
+                </svg>
+              </div>
+              <span class="badge">Now live</span>
             </div>
-            <h3 class="product-name">Velora</h3>
-            <p class="product-desc">A modern customer engagement and lead management platform that helps businesses capture, organize, and accelerate every customer connection.</p>
-            <ul class="product-points">
-              <li><span class="bullet" aria-hidden="true"></span>Capture leads from every channel into one organized view.</li>
-              <li><span class="bullet" aria-hidden="true"></span>Engage customers with timely, relevant, automated touchpoints.</li>
-              <li><span class="bullet" aria-hidden="true"></span>Accelerate connections with a pipeline that keeps momentum.</li>
+            <h3 class="product-card__name">Velora</h3>
+            <p class="product-card__desc">
+              A modern customer engagement and lead management platform that helps
+              businesses capture, organize, and accelerate every customer
+              connection.
+            </p>
+            <ul class="product-card__tags" aria-label="Velora highlights">
+              <li>Lead capture</li>
+              <li>Engagement</li>
+              <li>Acceleration</li>
             </ul>
-            <a class="product-link magnetic" href="https://velora.stack85.com" target="_blank" rel="noopener noreferrer">
-              <span>Visit Velora</span>
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <a class="btn btn--primary product-card__cta" href="https://velora.stack85.com" target="_blank" rel="noopener noreferrer">
+              Visit Velora
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             </a>
-          </div>
-          <div class="product-card-visual" aria-hidden="true">
-            <div class="visual-frame">
-              <div class="visual-line"></div>
-              <div class="visual-line short"></div>
-              <div class="visual-line"></div>
-              <div class="visual-line mid"></div>
-              <div class="visual-line short"></div>
-              <div class="visual-dot"></div>
-            </div>
-          </div>
-        </article>
+          </article>
 
-        <p class="products-note reveal">More products in progress. We ship when they're ready, not before.</p>
+          <!-- Placeholder for future products -->
+          <article class="product-card product-card--soon glass reveal" aria-disabled="true">
+            <div class="product-card__top">
+              <div class="product-logo product-logo--muted" aria-hidden="true">
+                <span class="product-logo__plus">+</span>
+              </div>
+              <span class="badge badge--muted">Coming soon</span>
+            </div>
+            <h3 class="product-card__name product-card__name--muted">More on the way</h3>
+            <p class="product-card__desc">
+              We're quietly building the next thing: thoughtful, fast, and built
+              to the same standard as Velora. Stay tuned.
+            </p>
+            <ul class="product-card__tags product-card__tags--muted">
+              <li>In development</li>
+              <li>Crafted in house</li>
+            </ul>
+            <span class="btn btn--ghost product-card__cta" aria-disabled="true">Coming soon</span>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- Philosophy -->
-    <section id="philosophy" class="section philosophy" aria-labelledby="philosophy-title">
+    <!-- Why Stack85 -->
+    <section class="why section" id="why" aria-labelledby="why-title">
       <div class="container">
         <div class="section-head reveal">
-          <p class="section-index">03. Philosophy</p>
-          <h2 id="philosophy-title">Principles we build against.</h2>
+          <span class="kicker">Why Stack85</span>
+          <h2 id="why-title" class="section-title">Principles we build on.</h2>
+          <p class="section-sub">Every decision ladders back to five commitments.</p>
         </div>
+
         <ol class="principles">
           <li class="principle reveal">
-            <span class="principle-num">01</span>
-            <div class="principle-body">
-              <h3>Clarity over cleverness.</h3>
-              <p>A simple idea, executed well, beats a clever one no one understands. We make the obvious choice and make it excellent.</p>
-            </div>
+            <span class="principle__num">01</span>
+            <div class="principle__icon" style="--c1:#7C5CFC;--c2:#B14DFF">✦</div>
+            <h3>Beautiful software</h3>
+            <p>Design isn't decoration. It's clarity made visible. Every screen earns its place.</p>
           </li>
           <li class="principle reveal">
-            <span class="principle-num">02</span>
-            <div class="principle-body">
-              <h3>Speed is a feature.</h3>
-              <p>Fast interfaces are respectful interfaces. Performance is designed in from the first line, never bolted on at the end.</p>
-            </div>
+            <span class="principle__num">02</span>
+            <div class="principle__icon" style="--c1:#22D3EE;--c2:#3B82F6">⚡</div>
+            <h3>Fast performance</h3>
+            <p>Speed is a feature. We optimize for the moments between click and response.</p>
           </li>
           <li class="principle reveal">
-            <span class="principle-num">03</span>
-            <div class="principle-body">
-              <h3>Restraint is taste.</h3>
-              <p>We remove more than we add. Everything that remains earns its place. Everything that doesn't, doesn't.</p>
-            </div>
+            <span class="principle__num">03</span>
+            <div class="principle__icon" style="--c1:#10B981;--c2:#22D3EE">◆</div>
+            <h3>Reliable systems</h3>
+            <p>Trust is built in production. Resilient, observable, and dependable, every time.</p>
           </li>
           <li class="principle reveal">
-            <span class="principle-num">04</span>
-            <div class="principle-body">
-              <h3>Trust compounds.</h3>
-              <p>Reliability, privacy, and honesty aren't features. They're the foundation. We'd rather be trusted than impressive.</p>
-            </div>
+            <span class="principle__num">04</span>
+            <div class="principle__icon" style="--c1:#FF5DA2;--c2:#FB7185">♥</div>
+            <h3>Thoughtful experiences</h3>
+            <p>We design for real people in real moments, anticipating need and removing friction.</p>
+          </li>
+          <li class="principle reveal">
+            <span class="principle__num">05</span>
+            <div class="principle__icon" style="--c1:#F59E0B;--c2:#FF5DA2">↻</div>
+            <h3>Continuous improvement</h3>
+            <p>Great software is never finished. We listen, measure, and refine, always.</p>
           </li>
         </ol>
       </div>
     </section>
 
     <!-- Contact -->
-    <section id="contact" class="section contact" aria-labelledby="contact-title">
-      <div class="container two-col">
-        <div class="col-intro reveal">
-          <p class="section-index">04. Contact</p>
-          <h2 id="contact-title">Let's talk.</h2>
-          <p class="big">Have a question, a partnership, or a problem we should help solve? We read everything.</p>
-        </div>
-        <div class="col-body reveal">
-          <a class="contact-email magnetic" href="mailto:hello@stack85.com">
-            <span class="contact-label">Email</span>
-            <span class="contact-value">hello@stack85.com</span>
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__inner">
+        <div class="contact__content reveal">
+          <span class="kicker">Contact</span>
+          <h2 id="contact-title" class="section-title">Let's build something good.</h2>
+          <p class="section-sub">
+            Questions, ideas, or just want to say hello? We read every message.
+          </p>
+          <a class="contact-email glass" href="mailto:velora@stack85.com">
+            <span class="contact-email__icon" aria-hidden="true">✉</span>
+            <span>velora@stack85.com</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </a>
-          <div class="contact-grid">
-            <div class="contact-item">
-              <span class="contact-label">Partnerships</span>
-              <a href="mailto:partners@stack85.com">partners@stack85.com</a>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">Careers</span>
-              <a href="mailto:careers@stack85.com">careers@stack85.com</a>
-            </div>
-            <div class="contact-item">
-              <span class="contact-label">Velora</span>
-              <a href="https://velora.stack85.com" target="_blank" rel="noopener noreferrer">velora.stack85.com</a>
-            </div>
-          </div>
+        </div>
+        <div class="contact__visual reveal" aria-hidden="true">
+          <div class="contact-blob"></div>
         </div>
       </div>
     </section>
-
   </main>
 
   <!-- Footer -->
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <a href="#top" class="footer-brand">
-          <span class="brand brand-mark">Stack85</span>
-          <span class="footer-tag">Software, refined.</span>
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a href="#top" class="brand">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" width="30" height="30"><rect x="3" y="3" width="34" height="34" rx="10" fill="url(#brandGrad)"/><path d="M14 13h12M14 20h12M14 27h7" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg>
+          </span>
+          <span class="brand__name">Stack85</span>
         </a>
-        <nav class="footer-nav" aria-label="Footer">
-          <a href="#about">About</a>
-          <a href="#products">Products</a>
-          <a href="#philosophy">Philosophy</a>
-          <a href="#contact">Contact</a>
-        </nav>
+        <p class="site-footer__tag">Modern software, simply built to last.</p>
       </div>
 
-      <div class="mega-wordmark" aria-hidden="true">Stack85</div>
-
-      <div class="footer-legal">
-        <p>&copy; <span id="year">2026</span> Stack85. All rights reserved.</p>
-        <a href="#top" class="to-top">Back to top <span aria-hidden="true">↑</span></a>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <div>
+          <h4>Stack85</h4>
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#why">Why Stack85</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Products</h4>
+          <ul>
+            <li><a href="https://velora.stack85.com" target="_blank" rel="noopener noreferrer">Velora</a></li>
+            <li><a href="#products">All products</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:velora@stack85.com">velora@stack85.com</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="site-footer__bar">
+      <div class="container site-footer__bar-inner">
+        <p>© <span id="year">2026</span> Stack85. All rights reserved.</p>
+        <p class="site-footer__made">Designed & built with care.</p>
       </div>
     </div>
   </footer>
 
-  <script src="script.js" defer></script>
+  <script src="js/main.js" defer></script>
 </body>
 </html>
